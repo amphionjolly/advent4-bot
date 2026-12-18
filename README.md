@@ -14,3 +14,4 @@ vs code, slack api, ngrok, hackclub nest, terminal
 
 the public hackclub channel for this bot
 _#advent4-bot_
+https://hackclub.enterprise.slack.com/archives/C0CTUPFU2CD
